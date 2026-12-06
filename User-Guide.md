@@ -37,7 +37,7 @@ Press A or any direction on the D-pad to bring up the controls. They sit in a th
 - Left and right on the D-pad move along the bar.
 - Previous, pause and next do what they say. The progress bar shows how far into the trailer you are, and you can tap it to jump.
 - Store opens the game's store page on top of the screensaver. Press B on the store page and you're back on the same trailer where you left off.
-- The stop sign never plays that game again: it's dropped from the playlist and the next trailer starts. Settings > Skipped Games lists everything you've skipped, and Remove puts a game back.
+- The stop sign never plays that game again: it's dropped from the playlist and the next trailer starts. On a DLC trailer it stops all DLC for that game instead, while the game's own trailers keep playing. Settings > Skipped Games lists everything you've skipped (DLC ones as "DLC for" the game), and Remove puts one back.
 - The button at the right end adds the game to your wishlist (a bookmark), or for a game you already own, opens its page in your library (three bars).
 
 ### Volume
