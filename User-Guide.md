@@ -106,12 +106,14 @@ Pick a source in the QAM or on the Settings page's Content tab:
 - Latest, Popular, Trending or Random: from the Steam store.
 - Tags: games with any of up to 10 Steam tags you choose.
 - For you: games on your wishlist, plus games you own and have played for less than an hour.
+- Wishlist: just your wishlist.
+- DLC: expansions and other DLC you don't have yet, for games you own. Steam's store is looked up a few dozen games at a time and the answers are kept for a week, so with a big library the list grows over the first few builds.
 
 ### Content controls
 
 Settings > Content uses the same content warnings as your Steam store preferences, and copies them the first time Trailer TV runs. Family-friendly hides everything with a warning, skips games rated ESRB M or AO and PEGI 16 or 18, and only plays trailers Steam marks as suitable for all ages.
 
-Skip games you own (off by default) leaves out trailers for games already in your library. With the For you source, that leaves just your wishlist. DLC counts on its own: an expansion you don't have yet still plays even when you own the game, and DLC trailers show a small green DLC tag next to the rating.
+Skip games you own (off by default) leaves out trailers for games already in your library. With the For you source, that leaves just your wishlist. DLC counts on its own: an expansion you don't have yet still plays even when you own the game, and DLC trailers show a small green DLC tag next to the rating. Only DLC for games I own (on by default) skips DLC for games you don't have, whatever the source.
 
 ## Playlist, history and skipped games
 
