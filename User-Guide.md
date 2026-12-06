@@ -113,7 +113,7 @@ Pick a source in the QAM or on the Settings page's Content tab:
 
 Settings > Content uses the same content warnings as your Steam store preferences, and copies them the first time Trailer TV runs. Family-friendly hides everything with a warning, skips games rated ESRB M or AO and PEGI 16 or 18, and only plays trailers Steam marks as suitable for all ages.
 
-Skip games you own (off by default) leaves out trailers for games already in your library. With the For you source, that leaves just your wishlist. DLC counts on its own: an expansion you don't have yet still plays even when you own the game, and DLC trailers show a small green DLC tag next to the rating. Only DLC for games I own (on by default) skips DLC for games you don't have, whatever the source.
+Skip games you own (off by default) leaves out trailers for games already in your library. With the For you source, that leaves just your wishlist. DLC counts on its own: an expansion you don't have yet still plays even when you own the game, and DLC trailers show a small green DLC tag next to the rating. Only DLC for games I own (on by default) skips DLC for games you don't have, whatever the source. DLC for games I've played first (on by default) has the DLC source start with the games you've spent the most time in, so their DLC turns up first.
 
 ## Playlist, history and skipped games
 
