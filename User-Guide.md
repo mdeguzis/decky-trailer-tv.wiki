@@ -22,6 +22,10 @@ While a trailer plays, the bottom left corner tells you what you're watching:
 - Under the title, the systems the game runs on natively, the way the Steam store shows them: Windows, Apple for macOS, and the Steam logo for SteamOS + Linux. A game that only runs on the Deck through Proton shows Windows alone.
 - Steam's overall review rating, like Very Positive (82%).
 
+DLC trailers play too. They carry a small green DLC tag between the platform icons and the rating, so an expansion isn't mistaken for the game itself.
+
+![A DLC trailer: The Binding of Isaac: Afterbirth, with the bookmark for a wishlisted game and the green DLC tag next to the rating](images/7-dlc.png)
+
 All of these hide while the player controls are up and come back when they go away. Settings > Player > Info text size makes the title and the line under it bigger or smaller together.
 
 ## Player controls
