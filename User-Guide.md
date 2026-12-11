@@ -107,6 +107,9 @@ Pick a source in the QAM or on the Settings page's Content tab:
 - Tags: games with any of up to 10 Steam tags you choose.
 - For you: games on your wishlist, plus games you own and have played for less than an hour.
 - Wishlist: just your wishlist.
+- Most wishlisted: Steam's most wishlisted upcoming games.
+- The Game Awards: every game on this year's Game Awards page on Steam (nominees, winners and the trailers shown at the show).
+- Steam sales: the sales Steam is featuring on its front page, moving on to the next one each time the playlist is built.
 - DLC: expansions and other DLC you don't have yet, for games you own. Steam's store is looked up a few dozen games at a time and the answers are kept for a week, so with a big library the list grows over the first few builds.
 
 ### Content controls
