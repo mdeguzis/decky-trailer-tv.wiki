@@ -128,6 +128,7 @@ The Settings page has three lists, each with a search box at the top (case and a
 
 ## Troubleshooting
 
-- Nothing plays: check Trailer TV is enabled in the QAM, and that Steam's own screensaver is off (Settings > Power > Start screensaver after: Disabled, for both battery and plugged in). The two share an idle timer and Steam's wins.
+- Nothing plays: check Trailer TV is enabled in the QAM. Trailer TV turns Steam's own screensaver off while it's on and puts it back when you turn Trailer TV off. If you switched Steam's back on by hand, turn it off again (Settings > Power > Start screensaver after: Disabled, for both battery and plugged in), since the two share an idle timer and Steam's wins.
+- "Waiting for the network..." or "Couldn't load trailers yet": the playlist build failed, usually because the network wasn't up yet after a reboot. Trailer TV keeps retrying on its own and starts playing as soon as trailers arrive. The line at the bottom shows whether it can reach Steam.
 - The Deck's screen still dims while trailers play: that's the Deck's compositor dimming the panel on its own timer, and plugins can't stop it. On a TV it doesn't matter, since the TV drives the picture.
 - Something else is off: Settings > Logs shows what the plugin did, and the debug overlay (Settings > General > Debug) shows the playback state on screen, including the last controller button the player saw, which helps when a button doesn't seem to do anything. Include the log when you [open an issue](https://github.com/mdeguzis/decky-trailer-tv/issues).
